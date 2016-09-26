@@ -5,5 +5,5 @@ general / [Hamburg](https://github.com/IBM-Hackathon/Hamburg2016/wiki) / [Berlin
 
 ## Table of contents
 
-1. [Watson Demos](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Demos)
-2. [HOWTO / Anleitungen](https://github.com/IBM-Hackathon/Hamburg2016/wiki/Howto)
+1. [Watson Demos](https://github.com/IBM-Hackathon/Germany2016/wiki/Demos)
+2. [HOWTO / Anleitungen](https://github.com/IBM-Hackathon/Germany2016/wiki/Howto)
