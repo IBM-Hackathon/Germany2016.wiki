@@ -22,10 +22,27 @@ Damit ist Einrichtung des Account abgeschlossen. Ein Trail-Account ist 30 Tage l
 
 ## Die erste Watson App
 
-...
+1. Auf [https://console.eu-gb.bluemix.net/](https://console.eu-gb.bluemix.net/) die Kategorie "Watson" anklicken
+2. Oben rechts das "+" bei "Get started now" anklicken.
+3. Einen Watson Service anklicken, z.B. "Personality Insights"
+4. Links auf "View Docs" klicken.
+5. Rechts auf "View Demo" klicken.
+6. Demo ausprobieren. Auf dem Tab "Body of Text" kann man auch eigene (englische) Texte eingeben, z.B. den auf http://www-05.ibm.com/de/hackathon/hackathon-hamburg-en.html
+7. Oben auf "Fork and Deploy on Bluemix" klicken
+8. Auf "LOG IN" klicken
+9. Beim erstmaliger Verwendung von "Bluemix DevOps Service" muss man sich einen shortname (z.B. tgau) aussuchen.
+10. Rückmeldung "Your alias has been created" mit "Continue" bestätigen.
+11. Namen der Anwendung (App Name) ggf kürzen, Region = "IBM Bluemix United Kindom", Organization = ..., Space = dev setzen und **deploy** klicken.
+12. Die DevOps Automatisierung forked den Code (git clone), erstellt ein Projekt auf JazzHub und deployed die Anwendung auf Bluemix. Nach einiger Zeit erscheint "Success!"
+13. EDIT CODE klicken
+14. Nach einiger Zeit (Geduld!) erscheint die auf Eclipse Orion basierende Web IDE von "Bluemix DevOps Services"
 
+## Bluemix DevOps Services
 
+* EDIT CODE = Web IDE
+* TRACK & PLAN = Scrum-based agile project management (Taskboards, Kanban Boards)
+* BUILD & DEPLOY = Pipeline vom Code direkt zur lauffähigen App auf Bluemix
 
-
-
- 
+Bluemix DevOps Services (BDS) bietet den Entwicklern ein eigenes Git Repository:  
+Git URL: `https://hub.jazz.net/git/<user-shortname>/<project>`  
+Alternativ gibt es eine Integration mit GitHub.com
