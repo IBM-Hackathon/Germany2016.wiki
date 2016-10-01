@@ -1,6 +1,6 @@
 ...
 
-# Erste Schritte Bluemix
+# Erste Schritte in Bluemix
 
 ## Account anlegen
 
@@ -17,7 +17,12 @@ Damit ist Einrichtung des Account abgeschlossen. Ein Trail-Account ist 30 Tage l
 
 ## Gültigkeit verlängern
 
+1. Oben auf das Kalendersymbol (Rechteck mit der 29 drin) klicken.
+2. Apply your "promo code" klicken.
 
+## Die erste Watson App
+
+...
 
 
 
