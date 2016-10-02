@@ -56,9 +56,9 @@ Alternativ gibt es eine Integration mit GitHub.com
   1. die alte classic Ansicht: https://console.eu-gb.bluemix.net/ -- im Folgenden nicht weiter betrachtet
   2. die neue Ansicht: [https://new-console.eu-gb.bluemix.net/#overview](https://new-console.eu-gb.bluemix.net/#overview)
 * Die (neue) Console bietet zwei Tabs:
-  1. [https://new-console.eu-gb.bluemix.net/#overview](Overview) - gut, um sich einen Überblick über die Möglichkeiten zu verschaffen und neue Elemente anzulegen
-  2. [https://new-console.eu-gb.bluemix.net/#all-items](All Items) - Überblick über angelegte Apps und Services
-* Der [https://new-console.eu-gb.bluemix.net/catalog/](Catalog) in der Menüleiste über die Übersicht aller auf der Bluemix Plattform zur Verfügung stehenden Services. [https://new-console.eu-gb.bluemix.net/catalog/?category=blueprints](Boilerplates) sind fertige Basisanwendungen als schneller start für eigene Entwicklungen. Manche kenne sie unter dem Begriff "Blueprint".
+  1. [Overview](https://new-console.eu-gb.bluemix.net/#overview)- gut, um sich einen Überblick über die Möglichkeiten zu verschaffen und neue Elemente anzulegen
+  2. [All Items](https://new-console.eu-gb.bluemix.net/#all-items) - Überblick über angelegte Apps und Services
+* Der [Catalog](https://new-console.eu-gb.bluemix.net/catalog/) in der Menüleiste über die Übersicht aller auf der Bluemix Plattform zur Verfügung stehenden Services. [Boilerplates](https://new-console.eu-gb.bluemix.net/catalog/?category=blueprints) sind fertige Basisanwendungen als schneller start für eigene Entwicklungen. Manche kenne sie unter dem Begriff "Blueprint".
 
 ## _Compute_ :: der eigener Server
 
