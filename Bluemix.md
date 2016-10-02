@@ -54,7 +54,7 @@ Alternativ gibt es eine Integration mit GitHub.com
 
 * Aktuell gibt es zwei Look & Feels  
   1. die alte classic Ansicht: https://console.eu-gb.bluemix.net/ -- im Folgenden nicht weiter betrachtet
-  2. die neue Ansicht: [https://new-console.eu-gb.bluemix.net/#overview](https://new-console.eu-gb.bluemix.net/#overview)
+  2. die neue Ansicht: [https://new-console.eu-gb.bluemix.net/](https://new-console.eu-gb.bluemix.net/)
 * Die (neue) Console bietet zwei Tabs:
   1. [Overview](https://new-console.eu-gb.bluemix.net/#overview)- gut, um sich einen Überblick über die Möglichkeiten zu verschaffen und neue Elemente anzulegen
   2. [All Items](https://new-console.eu-gb.bluemix.net/#all-items) - Überblick über angelegte Apps und Services
@@ -67,7 +67,7 @@ Alternativ gibt es eine Integration mit GitHub.com
 
 * [Console > All Items](https://new-console.eu-gb.bluemix.net/#all-items) zeigt die übersicht der eigenen Anwendungen. Ein klick auf die Zeile öffnet die Details.
 * **Getting Started** erklärt, wie man Bluemix über die Kommandozeile steuert
-* **Runtime > Environment Variables** zeigt den Inhalt der zentralen VCAP_Services - einer JSON Struktur, die unter anderen die **API-Keys** zum Zugriff auf die Services enthält. Gute Programme legen solche Informationen selbstverständlich nicht im Quelltext ab, sondern fragen holen sich die Daten zur Laufzeit über _VCAP_Services_.
+* **Runtime > Environment Variables** zeigt den Inhalt der zentralen VCAP_Services - einer JSON Struktur, die unter anderen die **API-Keys** zum Zugriff auf die Services enthält. Gute Programme legen solche Informationen selbstverständlich nicht im Quelltext ab, sondern holen sich die Daten zur Laufzeit über _VCAP_Services_.
 * **Logs** zeigt die Logausgaben der Anwendung
 * Auf Bluemix [logmet](https://logmet.eu-gb.bluemix.net/) stehen Grafana und Kibina zur Visualisierung der Loginformationen zur Verfügung.
 
