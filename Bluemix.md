@@ -61,9 +61,17 @@ Alternativ gibt es eine Integration mit GitHub.com
 * Der [Catalog](https://new-console.eu-gb.bluemix.net/catalog/) in der Menüleiste zeigt die Übersicht aller auf der Bluemix Plattform zur Verfügung stehenden Elemente:
   * Unter [Compute > Cloud Foundry Application](https://new-console.eu-gb.bluemix.net/catalog/starters) stehen RUNTIMES in zahlreichen Sprachen (Java, JavaScript via Node.js, Python, PHP, ...) zur Verfügung 
   * [Boilerplates](https://new-console.eu-gb.bluemix.net/catalog/?category=blueprints) sind fertige Basisanwendungen als schneller Start für eigene Entwicklungen. Manche kenne sie unter dem Begriff "Blueprint". Es sind Kombinationen einer Runtime sowie passenden Datenbank Services. Beispielsweise [Nodes.js mit der NoSQL CouchDB](https://new-console.eu-gb.bluemix.net/catalog/starters/nodejs-cloudant-db-web-starter/)
+* Ein Klick auf den eigenen Namen oben rechts öffenet ein PopUp-Menu das Zugriff auf die [Account](https://new-console.eu-gb.bluemix.net/account/#team-directory/?accountId=6ab0c68a54e59f4155f0bab40c29ccdf)-Verwaltung gibt. Über [Invite Team Members](https://new-console.eu-gb.bluemix.net/account/#invite-users/?accountId=6ab0c68a54e59f4155f0bab40c29ccdf) kann man andere User in seinen Account einladen. Es ist empfehlenswert sich pro Team auf einen Ziel-Account zu einigen, auf die fertige Anwendung deployed wird.
 
+## Management der eigenen Anwendungen
 
-## _Compute_ :: der eigener Server
+* [Console > All Items](https://new-console.eu-gb.bluemix.net/#all-items) zeigt die übersicht der eigenen Anwendungen. Ein klick auf die Zeile öffnet die Details.
+* **Getting Started** erklärt, wie man Bluemix über die Kommandozeile steuert
+* **Runtime > Environment Variables** zeigt den Inhalt der zentralen VCAP_Services - einer JSON Struktur, die unter anderen die **API-Keys** zum Zugriff auf die Services enthält. Gute Programme legen solche Informationen selbstverständlich nicht im Quelltext ab, sondern fragen holen sich die Daten zur Laufzeit über _VCAP_Services_.
+* **Logs** zeigt die Logausgaben der Anwendung
+* Auf Bluemix [logmet](https://logmet.eu-gb.bluemix.net/) stehen Grafana und Kibina zur Visualisierung der Loginformationen zur Verfügung.
+
+## _Compute_ :: eigene Server
 
 * Cloud Foundry Applications
 * IBM Containers (Docker)
