@@ -58,7 +58,10 @@ Alternativ gibt es eine Integration mit GitHub.com
 * Die (neue) Console bietet zwei Tabs:
   1. [Overview](https://new-console.eu-gb.bluemix.net/#overview)- gut, um sich einen Überblick über die Möglichkeiten zu verschaffen und neue Elemente anzulegen
   2. [All Items](https://new-console.eu-gb.bluemix.net/#all-items) - Überblick über angelegte Apps und Services
-* Der [Catalog](https://new-console.eu-gb.bluemix.net/catalog/) in der Menüleiste über die Übersicht aller auf der Bluemix Plattform zur Verfügung stehenden Services. [Boilerplates](https://new-console.eu-gb.bluemix.net/catalog/?category=blueprints) sind fertige Basisanwendungen als schneller start für eigene Entwicklungen. Manche kenne sie unter dem Begriff "Blueprint".
+* Der [Catalog](https://new-console.eu-gb.bluemix.net/catalog/) in der Menüleiste zeigt die Übersicht aller auf der Bluemix Plattform zur Verfügung stehenden Elemente:
+  * Unter [Compute > Cloud Foundry Application](https://new-console.eu-gb.bluemix.net/catalog/starters) stehen RUNTIMES in zahlreichen Sprachen (Java, JavaScript via Node.js, Python, PHP, ...) zur Verfügung 
+  * [Boilerplates](https://new-console.eu-gb.bluemix.net/catalog/?category=blueprints) sind fertige Basisanwendungen als schneller Start für eigene Entwicklungen. Manche kenne sie unter dem Begriff "Blueprint". Es sind Kombinationen einer Runtime sowie passenden Datenbank Services. Beispielsweise [Nodes.js mit der NoSQL CouchDB](https://new-console.eu-gb.bluemix.net/catalog/starters/nodejs-cloudant-db-web-starter/)
+
 
 ## _Compute_ :: der eigener Server
 
