@@ -17,6 +17,8 @@ Damit ist Einrichtung des Account abgeschlossen. Ein Trail-Account ist 30 Tage l
 
 ## Gültigkeit verlängern
 
+Den Code gibt es vor Ort.
+
 1. Oben auf das Kalendersymbol (Rechteck mit der 29 drin) klicken.
 2. Apply your "promo code" klicken.
 3. Oben zeigt der Kalender einen längeren Probezeitraum an (z.B. 70 Tage).
