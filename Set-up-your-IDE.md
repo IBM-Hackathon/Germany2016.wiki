@@ -67,7 +67,7 @@ In the 'Build & Deploy' section you are able to stage the build and deploy of yo
 10. Set the Working Directory, which usually is your Project name from Eclipse.
 11. Set the Build Archive Directory to 'target' and save your changes.
 12. Once the build is finished, you need to get the name of your WAR file by clicking the 'Last Execution Result'.
-13. Configure the 'Deploy Stage' by changing the 'Deploy Script':
+13. Configure the 'Deploy Stage' by changing the 'Deploy Script':<br>
 `#!/bin/bash`
 `cf push "${CF_APP}" -p "<YOUR APPLICATION WAR FILE>"`
 
