@@ -18,7 +18,7 @@
 
 Details are covered by the `<IDE_HOME>\info.txt` as well
 
-### Do-it-yourself: Starting from scratch
+### Do-it-yourself: Starting (almost) from scratch
 
 * Prerequisite: You have a proper configured JDK running on your system
 
@@ -35,3 +35,37 @@ Details are covered by the `<IDE_HOME>\info.txt` as well
 10. Finish the Installation
 
 You will have to provide some more user information once the Server instance is started.
+
+## Integration with Bluemix GitHub
+This sections describes a very quick way to publish your changes to Bluemix. Using Maven applications is very useful here, whereas other build and deploy tools (e.g. Gradle) should work very similar. Please notice, this might not the best approach though ;-)
+
+### 1) Starting with Bluemix DevOps Services
+IBM Bluemix DevOps Services allows managing your application by a GitHub repository.
+1. Add your application to a GitHub project via button on your application page.
+2. Copy the URL for the new repository
+
+### 2) Back to Eclipse
+Next step is adding the Maven project from Eclipse. [Sample applications using Maven are available in IBM Box](https://ibm.ent.box.com/files/0/f/11590666413/Sample_Applications). We need the Bluemix Git repository in Eclipse first.
+3. Open the 'Git Repositories' view in Eclipse (Window > Show View > other ... > Git > Git Repositories)
+4. Select 'Clone a Git repository' and insert the copied URL in the URI field. Additional fields should filled in automatically.
+5. Enter your Bluemix credentials for the 'Authentication' section. You might be asked to enter those later again. Make sure you check storing your credentials, so you do not need to enter them each time.
+6. Within the 'Git Repositories' view expand the 'Working Tree' and delete all folder and files, except `.git` and `.settings`.
+7. Select your Project in Eclipse ('Project Explorer' view) and share it with the repository (Right-click > Team > Share Project...).
+8. Make sure, you are adding a new working directory to the existing repository.
+9. Commit and Push all changes done so far.
+
+### 3) Returning to the Bluemix DevOps Services
+In the 'Build & Deploy' section you are able to stage the build and deploy of your application. If you are building locally and uploading a finished WAR, you can deploy directly. Otherwise, you need to Build your application first.
+9. Configure the 'Build Stage' and select 'Maven' from the 'Builder Type' drop down.
+10. Set the Working Directory, which usually is your Project name from Eclipse.
+11. Set the Build Archive Directory to 'target' and save your changes.
+12. Once the build is finished, you need to get the name of your WAR file by clicking the 'Last Execution Result'.
+13. Configure the 'Deploy Stage' by changing the 'Deploy Script':
+`#!/bin/bash`
+`cf push "${CF_APP}" -p "<YOUR APPLICATION WAR FILE>"`
+
+`# View logs`
+`#cf logs "${CF_APP}" --recent`
+14. Save the changes and start the stage.
+
+Congratulation, you finished your Build & Deploy!
