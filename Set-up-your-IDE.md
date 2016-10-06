@@ -36,7 +36,7 @@ Details are covered by the `<IDE_HOME>\info.txt` as well
 
 You will have to provide some more user information once the Server instance is started.
 
-## Integration with Bluemix GitHub
+## Integration with Bluemix GitHub - Build & Deploy
 
 This sections describes a very quick way to publish your changes to Bluemix. Using Maven applications is very useful here, whereas other build and deploy tools (e.g. Gradle) should work very similar. Please notice, this might not the best approach though ;-)
 
