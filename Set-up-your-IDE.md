@@ -68,11 +68,10 @@ In the 'Build & Deploy' section you are able to stage the build and deploy of yo
 11. Set the Build Archive Directory to 'target' and save your changes.
 12. Once the build is finished, you need to get the name of your WAR file by clicking the 'Last Execution Result'.
 13. Configure the 'Deploy Stage' by changing the 'Deploy Script':<br>
-`#!/bin/bash`
-`cf push "${CF_APP}" -p "<YOUR APPLICATION WAR FILE>"`
-
-`# View logs`
-`#cf logs "${CF_APP}" --recent`<br>
+<pre><code>#!/bin/bash
+cf push "${CF_APP}" -p "<YOUR APPLICATION WAR FILE>"
+# View logs`
+#cf logs "${CF_APP}" --recent</code></pre>
 14. Save the changes and start the stage.
 
 Congratulation, you finished your Build & Deploy!
