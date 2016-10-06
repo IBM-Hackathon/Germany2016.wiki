@@ -40,14 +40,14 @@ You will have to provide some more user information once the Server instance is 
 
 This sections describes a very quick way to publish your changes to Bluemix. Using Maven applications is very useful here, whereas other build and deploy tools (e.g. Gradle) should work very similar. Please notice, this might not the best approach though ;-)
 
-### 1) Starting with Bluemix DevOps Services
+### Starting with Bluemix DevOps Services
 
 IBM Bluemix DevOps Services allows managing your application by a GitHub repository.
 
 1. Add your application to a GitHub project via button on your application page.
 2. Copy the URL for the new repository
 
-### 2) Back to Eclipse
+### Back to Eclipse
 
 Next step is adding the Maven project from Eclipse. [Sample applications using Maven are available in IBM Box](https://ibm.ent.box.com/files/0/f/11590666413/Sample_Applications). We need the Bluemix Git repository in Eclipse first.
 
@@ -59,7 +59,7 @@ Next step is adding the Maven project from Eclipse. [Sample applications using M
 8. Make sure, you are adding a new working directory to the existing repository.
 9. Commit and Push all changes done so far.
 
-### 3) Returning to the Bluemix DevOps Services
+### Returning to the Bluemix DevOps Services
 
 In the 'Build & Deploy' section you are able to stage the build and deploy of your application. If you are building locally and uploading a finished WAR, you can deploy directly. Otherwise, you need to Build your application first.
 
@@ -72,7 +72,7 @@ In the 'Build & Deploy' section you are able to stage the build and deploy of yo
 `cf push "${CF_APP}" -p "<YOUR APPLICATION WAR FILE>"`
 
 `# View logs`
-`#cf logs "${CF_APP}" --recent`
+`#cf logs "${CF_APP}" --recent`<br>
 14. Save the changes and start the stage.
 
 Congratulation, you finished your Build & Deploy!
