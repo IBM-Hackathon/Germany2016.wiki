@@ -43,6 +43,7 @@ This sections describes a very quick way to publish your changes to Bluemix. Usi
 ### 1) Starting with Bluemix DevOps Services
 
 IBM Bluemix DevOps Services allows managing your application by a GitHub repository.
+
 1. Add your application to a GitHub project via button on your application page.
 2. Copy the URL for the new repository
 
