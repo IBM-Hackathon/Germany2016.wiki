@@ -4,7 +4,7 @@
 
 ## Account anlegen
 
-1. Öffne [https://console.eu-gb.bluemix.net/](https://console.eu-gb.bluemix.net/)
+1. Öffne [https://new-console.eu-gb.bluemix.net/](https://new-console.eu-gb.bluemix.net/)
 2. Klicke "SIGN UP"
 3. Daten eingeben und "Create Account" klicken
 4. EMails abrufen und in der EMail vom Absender "The Bluemix Team" den Link "Confirm your account" klicken
@@ -44,7 +44,7 @@ Nach dem Probezeitraum kann Bluemix weiterhin kostenlos im "free tier" mit wenig
 
 ## Bluemix DevOps Services
 
-* EDIT CODE = Web IDE
+* EDIT CODE = Web IDE (Eclipse Orion)
 * TRACK & PLAN = Scrum-based agile project management (Taskboards, Kanban Boards)
 * BUILD & DEPLOY = Pipeline vom Code direkt zur lauffähigen App auf Bluemix
 
@@ -81,3 +81,7 @@ Alternativ gibt es eine Integration mit GitHub.com
 * IBM Virtual Servers
 * OpenWhisk - (Serverless Computing)
 
+## Kommandozeile :: für alle die lieber Tippen statt wischen und Maus schubsen
+
+* Der offene Standard: [CloudFoundry CLI](https://github.com/cloudfoundry/cli/releases)
+* Das [Bluemix CLI](http://clis.ng.bluemix.net/ui/home.html) hat bash/zsh autocomplete und unterstützt auch Container sowie VMS.
