@@ -84,4 +84,4 @@ Alternativ gibt es eine Integration mit GitHub.com
 ## Kommandozeile :: für alle die lieber Tippen statt wischen und Maus schubsen
 
 * Der offene Standard: [CloudFoundry CLI](https://github.com/cloudfoundry/cli/releases)
-* Das [Bluemix CLI](http://clis.ng.bluemix.net/ui/home.html) hat bash/zsh autocomplete und unterstützt auch Container sowie VMS.
+* Das [Bluemix CLI](http://clis.ng.bluemix.net/ui/home.html) hat bash/zsh autocomplete und unterstützt auch Container sowie VMs.
